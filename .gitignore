@@ -1,0 +1,9 @@
+work/
+transcript
+vsim.wlf
+*.vcd
+*.fst
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
