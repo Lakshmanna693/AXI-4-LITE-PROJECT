@@ -39,7 +39,12 @@ tb/classes/                  Transactions, sequences, UVM components, tests
 tb/axi_top.sv                Clock, reset, DUT, and UVM entry point
 sim/questa.do                Questa compile and run script
 docs/requirements.md         Requirements mapped from the source printout
+docs/images/axi-waveform.png Sanitized AXI waveform capture
 ```
+
+## Waveform capture
+
+![AXI4-Lite simulation waveform](docs/images/axi-waveform.png)
 
 ## Design notes and assumptions
 
